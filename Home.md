@@ -10,7 +10,7 @@ Here is my text.
 |Task|Use it to provide instructional information, answering the question, "How to do this?"|
 |Reference|Use it to provide additional information, such as a table with reference values, or additional information.|
 
-![An image of a bird.] (https://github.com/CindyBee123/Technical-Documentation-Sample-Project/blob/main/Blue%2BBird.jpg)
+![An Image of a bird](https://github.com/CindyBee123/Technical-Documentation-Sample-Project/blob/main/Blue%2BBird.jpg)
 
 ## Heading 2
 ### Heading 3
